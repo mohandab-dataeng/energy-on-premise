@@ -8,3 +8,12 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Variable d'environements
+.env
+
+# Folders
+/data
+
+# Files
+
